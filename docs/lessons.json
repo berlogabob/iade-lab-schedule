@@ -1,23 +1,8 @@
 {
- "updated": "2026-11-29 07:24",
- "stamp": "20261129T072625Z",
- "all_sha": "f3e0a2af6521b3e3ade3670c96ef13ac88d0facd",
+ "updated": "2026-12-01 01:59",
+ "stamp": "20261201T020133Z",
+ "all_sha": "838796ef67838a7b72f6bd2227639acb38705bc1",
  "lessons": [
-  {
-   "start": "09:00",
-   "end": "12:00",
-   "course": "Projeto de Jogo 2D/2D Game Design",
-   "groups": [
-    "LDJO003D01"
-   ],
-   "teachers": [
-    "Pamela Teubig"
-   ],
-   "type": "P",
-   "source_url": "https://horariosturmas.europeia.pt/UE_IADE/HorariosTurmas/turma_LDJO003D01_295_20261130.html",
-   "date": "2026-11-30",
-   "room": "Lab. e Estudo de Jogos - Tech Lab (Oriente)"
-  },
   {
    "start": "09:00",
    "end": "11:00",
