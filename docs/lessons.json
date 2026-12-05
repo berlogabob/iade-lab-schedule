@@ -1,23 +1,8 @@
 {
- "updated": "2026-12-04 20:48",
- "stamp": "20261204T205224Z",
- "all_sha": "73b51e8644db644fef47d97c599d9ea369a036c6",
+ "updated": "2026-12-05 07:43",
+ "stamp": "20261205T074857Z",
+ "all_sha": "004cb94cd9850d416c3e919a4d9d81379a43181d",
  "lessons": [
-  {
-   "start": "14:00",
-   "end": "17:00",
-   "course": "Projeto de Jogo em Grelha/Grid-Based Game Project",
-   "groups": [
-    "LDJO001D01"
-   ],
-   "teachers": [
-    "José Graça"
-   ],
-   "type": "P",
-   "source_url": "https://horariosturmas.europeia.pt/UE_IADE/HorariosTurmas/turma_LDJO001D01_294_2026113020261207.html",
-   "date": "2026-12-04",
-   "room": "Lab. e Estudo de Jogos - Tech Lab (Oriente)"
-  },
   {
    "start": "09:00",
    "end": "12:00",
