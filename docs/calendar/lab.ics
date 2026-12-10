@@ -23,61 +23,8 @@ TZNAME:WEST
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3e769116ca5a31a049c6917138d4f3e254561356@iade-lab-schedule
-DTSTAMP:20261209T112130Z
-DTSTART;TZID=Europe/Lisbon:20261209T090000
-DTEND;TZID=Europe/Lisbon:20261209T110000
-SUMMARY:Frameworks para Jogos / Game Frameworks
-LOCATION:Lab. e Estudo de Jogos - Tech Lab (Oriente)
-DESCRIPTION:Rita Malaquias\nGroups: LTCR005D01\nP\nhttps://horariosturmas.e
- uropeia.pt/UE_IADE/HorariosTurmas/turma_LTCR005D01_435_2026113020261207.ht
- ml
-END:VEVENT
-BEGIN:VEVENT
-UID:1956a0107738187985606d8e291bf61937e2709d@iade-lab-schedule
-DTSTAMP:20261209T112130Z
-DTSTART;TZID=Europe/Lisbon:20261209T110000
-DTEND;TZID=Europe/Lisbon:20261209T133000
-SUMMARY:Projeto de Realidade Virtual/Virtual Reality Design
-LOCATION:Lab. e Estudo de Jogos - Tech Lab (Oriente)
-DESCRIPTION:Eulerson Rodrigues\nGroups: LTCR003D01\nP\nhttps://horariosturm
- as.europeia.pt/UE_IADE/HorariosTurmas/turma_LTCR003D01_434_202611302026120
- 7.html
-END:VEVENT
-BEGIN:VEVENT
-UID:76e89a46fe6be9d95edc41dfa8206fdc9063a7d3@iade-lab-schedule
-DTSTAMP:20261209T112130Z
-DTSTART;TZID=Europe/Lisbon:20261209T110000
-DTEND;TZID=Europe/Lisbon:20261209T133000
-SUMMARY:Projeto V / Project V
-LOCATION:Lab. e Estudo de Jogos - Tech Lab (Oriente)
-DESCRIPTION:Eulerson Rodrigues\nGroups: LTCR005D01\nP\nhttps://horariosturm
- as.europeia.pt/UE_IADE/HorariosTurmas/turma_LTCR005D01_435_202611302026120
- 7.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ffca8fc2682cfcd73b86263b00329ea68b6b97d4@iade-lab-schedule
-DTSTAMP:20261209T112130Z
-DTSTART;TZID=Europe/Lisbon:20261209T140000
-DTEND;TZID=Europe/Lisbon:20261209T160000
-SUMMARY:Projeto Multijogador / Multiplayer Project
-LOCATION:Lab. e Estudo de Jogos - Tech Lab (Oriente)
-DESCRIPTION:Bernardo Rodrigues\nGroups: LDJO005D01\nP\nhttps://horariosturm
- as.europeia.pt/UE_IADE/HorariosTurmas/turma_LDJO005D01_293_20261207.html
-END:VEVENT
-BEGIN:VEVENT
-UID:da5873655bd64fb2706bf156dbb60e4b1d88dc22@iade-lab-schedule
-DTSTAMP:20261209T112130Z
-DTSTART;TZID=Europe/Lisbon:20261209T163000
-DTEND;TZID=Europe/Lisbon:20261209T183000
-SUMMARY:Projeto de Jogo em Grelha/Grid-Based Game Project
-LOCATION:Lab. e Estudo de Jogos - Tech Lab (Oriente)
-DESCRIPTION:José Graça\nGroups: LDJO001D01\nP\nhttps://horariosturmas.eur
- opeia.pt/UE_IADE/HorariosTurmas/turma_LDJO001D01_294_2026113020261207.html
-END:VEVENT
-BEGIN:VEVENT
 UID:c022c26d944c744057042c0af62b0b75b3d7caed@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261210T090000
 DTEND;TZID=Europe/Lisbon:20261210T110000
 SUMMARY:Frameworks para Jogos / Game Frameworks
@@ -88,7 +35,7 @@ DESCRIPTION:Rita Malaquias\nGroups: LTCR003D01\nP\nhttps://horariosturmas.e
 END:VEVENT
 BEGIN:VEVENT
 UID:c9e9d3900772335a9355f35bb5c44f18ea27f082@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261210T110000
 DTEND;TZID=Europe/Lisbon:20261210T140000
 SUMMARY:Programação para Realidade Virtual/Virtual Reality Programming
@@ -98,7 +45,7 @@ DESCRIPTION:José Graça\nGroups: LTCR003D01\nP\nhttps://horariosturmas.eur
 END:VEVENT
 BEGIN:VEVENT
 UID:f5d6ebd2e9f48a105d7d031b2ba4d43ea089d22f@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261210T110000
 DTEND;TZID=Europe/Lisbon:20261210T140000
 SUMMARY:Desenvolvimento de Realidade Virtual / VR Development
@@ -108,7 +55,7 @@ DESCRIPTION:José Graça\nGroups: LTCR005D01\nP\nhttps://horariosturmas.eur
 END:VEVENT
 BEGIN:VEVENT
 UID:5488025f07da58976dca791cc6b7eaf9102f8795@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261210T140000
 DTEND;TZID=Europe/Lisbon:20261210T160000
 SUMMARY:Tecnologias Emergentes para Jogos
@@ -118,7 +65,7 @@ DESCRIPTION:David Mendes Ramos\nGroups: LDJO005D01\nP\nhttps://horariosturm
 END:VEVENT
 BEGIN:VEVENT
 UID:51e76b7361be4120a0f12cc081bcffbd4e66c50d@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261211T140000
 DTEND;TZID=Europe/Lisbon:20261211T170000
 SUMMARY:Projeto de Jogo em Grelha/Grid-Based Game Project
@@ -128,7 +75,7 @@ DESCRIPTION:José Graça\nGroups: LDJO001D01\nP\nhttps://horariosturmas.eur
 END:VEVENT
 BEGIN:VEVENT
 UID:e32b5b591d7e2796e200e5e24323275a907577a8@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261214T090000
 DTEND;TZID=Europe/Lisbon:20261214T120000
 SUMMARY:Projeto de Jogo 2D/2D Game Design
@@ -138,7 +85,7 @@ DESCRIPTION:Pamela Teubig\nGroups: LDJO003D01\nP\nhttps://horariosturmas.eu
 END:VEVENT
 BEGIN:VEVENT
 UID:4ee8acd500878a1586c13744bcdd465f4cb73b0e@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261215T113000
 DTEND;TZID=Europe/Lisbon:20261215T133000
 SUMMARY:Projeto de Visualização de Informação
@@ -149,7 +96,7 @@ DESCRIPTION:Ângela Isabel Maria Xavier Barros\nGroups: LEIIGS07D01\, LIGS0
 END:VEVENT
 BEGIN:VEVENT
 UID:c566aab4b192cefed4ccfc7daa6b3d463f2ed7bb@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261215T150000
 DTEND;TZID=Europe/Lisbon:20261215T170000
 SUMMARY:Design para Jogos / Game Design
@@ -159,7 +106,7 @@ DESCRIPTION:Eulerson Rodrigues\nGroups: LTCR005D01\nP\nhttps://horariosturm
 END:VEVENT
 BEGIN:VEVENT
 UID:3973d0e07acb521bc9a53a45bd40ceeae1e3abe3@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261215T190000
 DTEND;TZID=Europe/Lisbon:20261215T230000
 SUMMARY:Projeto de Design e Conceptualização de Jogos/Games Design and Co
@@ -170,7 +117,7 @@ DESCRIPTION:Eulerson Rodrigues\nGroups: MDPJ001N01\nP\nhttps://horariosturm
 END:VEVENT
 BEGIN:VEVENT
 UID:06350d314b06d459db1cd6c266e6421f955d8454@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261216T110000
 DTEND;TZID=Europe/Lisbon:20261216T133000
 SUMMARY:Projeto V / Project V
@@ -180,7 +127,7 @@ DESCRIPTION:Eulerson Rodrigues\nGroups: LTCR005D01\nP\nhttps://horariosturm
 END:VEVENT
 BEGIN:VEVENT
 UID:ad27b11d3234a2c8e214df7bdc4df215060fe006@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261216T140000
 DTEND;TZID=Europe/Lisbon:20261216T160000
 SUMMARY:Projeto Multijogador / Multiplayer Project
@@ -190,7 +137,7 @@ DESCRIPTION:Bernardo Rodrigues\nGroups: LDJO005D01\nP\nhttps://horariosturm
 END:VEVENT
 BEGIN:VEVENT
 UID:81cb5a9fd4e671ce3b8c7c2739a32db2492bd1b2@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261216T163000
 DTEND;TZID=Europe/Lisbon:20261216T183000
 SUMMARY:Projeto de Jogo em Grelha/Grid-Based Game Project
@@ -200,7 +147,7 @@ DESCRIPTION:José Graça\nGroups: LDJO001D01\nP\nhttps://horariosturmas.eur
 END:VEVENT
 BEGIN:VEVENT
 UID:7fbb45cd1243e5028fb7691fcc68e6691d51b058@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20261218T140000
 DTEND;TZID=Europe/Lisbon:20261218T170000
 SUMMARY:Projeto de Jogo em Grelha/Grid-Based Game Project
@@ -210,7 +157,7 @@ DESCRIPTION:José Graça\nGroups: LDJO001D01\nP\nhttps://horariosturmas.eur
 END:VEVENT
 BEGIN:VEVENT
 UID:b1d3a1300c4a34071a90607bc93d7f36c1c34084@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20270105T190000
 DTEND;TZID=Europe/Lisbon:20270105T230000
 SUMMARY:Projeto de Design e Conceptualização de Jogos/Games Design and Co
@@ -221,7 +168,7 @@ DESCRIPTION:Eulerson Rodrigues\nGroups: MDPJ001N01\nP\nhttps://horariosturm
 END:VEVENT
 BEGIN:VEVENT
 UID:1461c9262ced80038dd21fa08e3e1d82db6083a6@iade-lab-schedule
-DTSTAMP:20261209T112130Z
+DTSTAMP:20261210T030022Z
 DTSTART;TZID=Europe/Lisbon:20270112T190000
 DTEND;TZID=Europe/Lisbon:20270112T230000
 SUMMARY:Projeto de Design e Conceptualização de Jogos/Games Design and Co
