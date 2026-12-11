@@ -1,68 +1,8 @@
 {
- "updated": "2026-12-10 02:58",
- "stamp": "20261210T030022Z",
- "all_sha": "5051961756d1b5ae2ca425b29e87c4aac655cef5",
+ "updated": "2026-12-11 15:02",
+ "stamp": "20261211T150332Z",
+ "all_sha": "e529bcfeffab03e543cdb6a526aa7a1262dd7617",
  "lessons": [
-  {
-   "start": "09:00",
-   "end": "11:00",
-   "course": "Frameworks para Jogos / Game Frameworks",
-   "groups": [
-    "LTCR003D01"
-   ],
-   "teachers": [
-    "Rita Malaquias"
-   ],
-   "type": "P",
-   "source_url": "https://horariosturmas.europeia.pt/UE_IADE/HorariosTurmas/turma_LTCR003D01_434_2026113020261207.html",
-   "date": "2026-12-10",
-   "room": "Lab. e Estudo de Jogos - Tech Lab (Oriente)"
-  },
-  {
-   "start": "11:00",
-   "end": "14:00",
-   "course": "Programação para Realidade Virtual/Virtual Reality Programming",
-   "groups": [
-    "LTCR003D01"
-   ],
-   "teachers": [
-    "José Graça"
-   ],
-   "type": "P",
-   "source_url": "https://horariosturmas.europeia.pt/UE_IADE/HorariosTurmas/turma_LTCR003D01_434_2026113020261207.html",
-   "date": "2026-12-10",
-   "room": "Lab. e Estudo de Jogos - Tech Lab (Oriente)"
-  },
-  {
-   "start": "11:00",
-   "end": "14:00",
-   "course": "Desenvolvimento de Realidade Virtual / VR Development",
-   "groups": [
-    "LTCR005D01"
-   ],
-   "teachers": [
-    "José Graça"
-   ],
-   "type": "P",
-   "source_url": "https://horariosturmas.europeia.pt/UE_IADE/HorariosTurmas/turma_LTCR005D01_435_2026113020261207.html",
-   "date": "2026-12-10",
-   "room": "Lab. e Estudo de Jogos - Tech Lab (Oriente)"
-  },
-  {
-   "start": "14:00",
-   "end": "16:00",
-   "course": "Tecnologias Emergentes para Jogos",
-   "groups": [
-    "LDJO005D01"
-   ],
-   "teachers": [
-    "David Mendes Ramos"
-   ],
-   "type": "P",
-   "source_url": "https://horariosturmas.europeia.pt/UE_IADE/HorariosTurmas/turma_LDJO005D01_293_20261207.html",
-   "date": "2026-12-10",
-   "room": "Lab. e Estudo de Jogos - Tech Lab (Oriente)"
-  },
   {
    "start": "14:00",
    "end": "17:00",
