@@ -1,39 +1,8 @@
 {
- "updated": "2026-12-15 13:54",
- "stamp": "20261215T135559Z",
- "all_sha": "81a2389a3365008dcf52cd6e1274f2eb10924c9e",
+ "updated": "2026-12-16 08:31",
+ "stamp": "20261216T083324Z",
+ "all_sha": "3624ace139f15d7e5ba6e711632dcf1248ee3aeb",
  "lessons": [
-  {
-   "start": "11:30",
-   "end": "13:30",
-   "course": "Projeto de Visualização de Informação",
-   "groups": [
-    "LEIIGS07D01",
-    "LIGS005D01"
-   ],
-   "teachers": [
-    "Ângela Isabel Maria Xavier Barros"
-   ],
-   "type": "P",
-   "source_url": "https://horariosturmas.europeia.pt/UE_IADE/HorariosTurmas/turma_LEIIGS07D01_795_20261214.html",
-   "date": "2026-12-15",
-   "room": "Lab. e Estudo de Jogos - Tech Lab (Oriente)"
-  },
-  {
-   "start": "19:00",
-   "end": "23:00",
-   "course": "Projeto de Design e Conceptualização de Jogos/Games Design and Conceptualization",
-   "groups": [
-    "MDPJ001N01"
-   ],
-   "teachers": [
-    "Eulerson Rodrigues"
-   ],
-   "type": "P",
-   "source_url": "https://horariosturmas.europeia.pt/UE_IADE/HorariosTurmas/turma_MDPJ001N01_981_20261214.html",
-   "date": "2026-12-15",
-   "room": "Lab. e Estudo de Jogos - Tech Lab (Oriente)"
-  },
   {
    "start": "14:00",
    "end": "16:00",

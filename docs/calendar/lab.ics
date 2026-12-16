@@ -23,30 +23,8 @@ TZNAME:WEST
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4ee8acd500878a1586c13744bcdd465f4cb73b0e@iade-lab-schedule
-DTSTAMP:20261215T135559Z
-DTSTART;TZID=Europe/Lisbon:20261215T113000
-DTEND;TZID=Europe/Lisbon:20261215T133000
-SUMMARY:Projeto de Visualização de Informação
-LOCATION:Lab. e Estudo de Jogos - Tech Lab (Oriente)
-DESCRIPTION:Ângela Isabel Maria Xavier Barros\nGroups: LEIIGS07D01\, LIGS0
- 05D01\nP\nhttps://horariosturmas.europeia.pt/UE_IADE/HorariosTurmas/turma_
- LEIIGS07D01_795_20261214.html
-END:VEVENT
-BEGIN:VEVENT
-UID:3973d0e07acb521bc9a53a45bd40ceeae1e3abe3@iade-lab-schedule
-DTSTAMP:20261215T135559Z
-DTSTART;TZID=Europe/Lisbon:20261215T190000
-DTEND;TZID=Europe/Lisbon:20261215T230000
-SUMMARY:Projeto de Design e Conceptualização de Jogos/Games Design and Co
- nceptualization
-LOCATION:Lab. e Estudo de Jogos - Tech Lab (Oriente)
-DESCRIPTION:Eulerson Rodrigues\nGroups: MDPJ001N01\nP\nhttps://horariosturm
- as.europeia.pt/UE_IADE/HorariosTurmas/turma_MDPJ001N01_981_20261214.html
-END:VEVENT
-BEGIN:VEVENT
 UID:ad27b11d3234a2c8e214df7bdc4df215060fe006@iade-lab-schedule
-DTSTAMP:20261215T135559Z
+DTSTAMP:20261216T083324Z
 DTSTART;TZID=Europe/Lisbon:20261216T140000
 DTEND;TZID=Europe/Lisbon:20261216T160000
 SUMMARY:Projeto Multijogador / Multiplayer Project
@@ -56,7 +34,7 @@ DESCRIPTION:Bernardo Rodrigues\nGroups: LDJO005D01\nP\nhttps://horariosturm
 END:VEVENT
 BEGIN:VEVENT
 UID:81cb5a9fd4e671ce3b8c7c2739a32db2492bd1b2@iade-lab-schedule
-DTSTAMP:20261215T135559Z
+DTSTAMP:20261216T083324Z
 DTSTART;TZID=Europe/Lisbon:20261216T163000
 DTEND;TZID=Europe/Lisbon:20261216T183000
 SUMMARY:Projeto de Jogo em Grelha/Grid-Based Game Project
@@ -66,7 +44,7 @@ DESCRIPTION:José Graça\nGroups: LDJO001D01\nP\nhttps://horariosturmas.eur
 END:VEVENT
 BEGIN:VEVENT
 UID:7fbb45cd1243e5028fb7691fcc68e6691d51b058@iade-lab-schedule
-DTSTAMP:20261215T135559Z
+DTSTAMP:20261216T083324Z
 DTSTART;TZID=Europe/Lisbon:20261218T140000
 DTEND;TZID=Europe/Lisbon:20261218T170000
 SUMMARY:Projeto de Jogo em Grelha/Grid-Based Game Project
@@ -76,7 +54,7 @@ DESCRIPTION:José Graça\nGroups: LDJO001D01\nP\nhttps://horariosturmas.eur
 END:VEVENT
 BEGIN:VEVENT
 UID:b1d3a1300c4a34071a90607bc93d7f36c1c34084@iade-lab-schedule
-DTSTAMP:20261215T135559Z
+DTSTAMP:20261216T083324Z
 DTSTART;TZID=Europe/Lisbon:20270105T190000
 DTEND;TZID=Europe/Lisbon:20270105T230000
 SUMMARY:Projeto de Design e Conceptualização de Jogos/Games Design and Co
@@ -87,7 +65,7 @@ DESCRIPTION:Eulerson Rodrigues\nGroups: MDPJ001N01\nP\nhttps://horariosturm
 END:VEVENT
 BEGIN:VEVENT
 UID:1461c9262ced80038dd21fa08e3e1d82db6083a6@iade-lab-schedule
-DTSTAMP:20261215T135559Z
+DTSTAMP:20261216T083324Z
 DTSTART;TZID=Europe/Lisbon:20270112T190000
 DTEND;TZID=Europe/Lisbon:20270112T230000
 SUMMARY:Projeto de Design e Conceptualização de Jogos/Games Design and Co
